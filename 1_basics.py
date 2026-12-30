@@ -1,3 +1,3 @@
 # 5-7-26
 
-print("chai and cod")
+print("chai and code")
